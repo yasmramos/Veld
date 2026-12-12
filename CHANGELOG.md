@@ -8,7 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Added
-- Placeholder for future features
+- Port dependency graph node tracking to the annotation processor with built-in and custom scope identifiers (#100).
 
 ### Changed
 - Bumped Byte Buddy to 1.18.3 in dependency management
